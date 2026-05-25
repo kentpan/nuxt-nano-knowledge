@@ -1,0 +1,49 @@
+{
+  "name": "nuxt-nano-knowledge",
+  "private": true,
+  "type": "module",
+  "description": "Nuxt module for building a knowledge with LanceDB and Nuxt",
+  "version": "1.0.1",
+  "author": "kentpan <ayue222@126.com>",
+  "keywords": [
+    "nuxt",
+    "knowledge",
+    "lancedb",
+    "vectordb",
+    "rag-search"
+  ],
+  "scripts": {
+    "dev": "nuxt dev --port 3002",
+    "build": "nuxt build",
+    "start": "nuxt preview",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@lancedb/lancedb": "^0.29.0",
+    "@nuxt/icon": "^1.10.0",
+    "@tailwindcss/postcss": "^4.0.0",
+    "@xenova/transformers": "^2.17.2",
+    "apache-arrow": "^18.1.0",
+    "better-sqlite3": "^11.10.0",
+    "lowdb": "7.0.1",
+    "mongoose": "^8.19.0",
+    "markdown-it": "^14.0.0",
+    "nuxt": "^4.0.0",
+    "tailwindcss": "^4.0.0",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/markdown-it": "^14.0.0",
+    "@types/uuid": "^10.0.0",
+    "typescript": "^5.7.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "sharp": "npm:empty-npm-package@1.0.0"
+    }
+  },
+  "overrides": {
+    "sharp": "npm:empty-npm-package@1.0.0"
+  }
+}

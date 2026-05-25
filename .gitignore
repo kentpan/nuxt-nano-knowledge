@@ -1,0 +1,35 @@
+# dependencies
+node_modules
+
+# nuxt
+.nuxt/
+.output/
+
+# runtime data
+server/data/lowdb-knowledge.json
+server/data/knowledge.db
+server/data/knowledge.db-*
+server/data/lancedb/
+
+# misc
+.DS_Store
+*.pem
+*.log
+dev.log
+dev.out.log
+server.log
+
+# env
+.env*
+
+# typescript
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+.claude
+.z-ai-config
+
+# upload
+upload/
